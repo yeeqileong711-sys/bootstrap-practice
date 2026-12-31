@@ -1,0 +1,54 @@
+/* ===================================================
+Custom CSS for Kopi Kita Cafe
+Only for features NOT provided by Bootstrap 5
+=================================================== */
+/* 1. Brand color variables (Bootstrap has no coffee palette) */
+:root {
+--coffee-dark: #2c1e16;
+--coffee-brown: #6f4e37;
+--coffee-gold: #d9a05b;
+--coffee-gold-hover: #c78d46;
+}
+/* 2. Offset anchor jumps so the sticky navbar doesn't cover headings */
+section {
+scroll-margin-top: 70px;
+}
+/* 3. Custom hero gradient & 60vh height (not built into Bootstrap) */
+.hero-section {
+min-height: 60vh;
+background: linear-gradient(135deg, var(--coffee-dark), var(--coffee-brown));
+/* Optional: To use a real background photo instead, save hero.jpg in images/
+and uncomment the line below (remember ../ because style.css is inside css/): */
+/* background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)), url("../images/hero.jpg")
+center/cover no-repeat; */
+}
+/* 4. Custom brand button & badge colors */
+.btn-coffee {
+background-color: var(--coffee-gold);
+border-color: var(--coffee-gold);
+color: var(--coffee-dark);
+}
+.btn-coffee:hover,
+.btn-coffee:focus {
+background-color: var(--coffee-gold-hover);
+border-color: var(--coffee-gold-hover);
+color: #1a110c;
+}
+.bg-coffee {
+background-color: var(--coffee-brown);
+color: #ffffff;
+}
+/* 5. Smooth hover lift & subtle image zoom on menu cards */
+.menu-card {
+transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.menu-card:hover {
+transform: translateY(-6px);
+box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12) !important;
+}
+.menu-card .ratio img {
+transition: transform 0.35s ease;
+}
+.menu-card:hover .ratio img {
+transform: scale(1.06);
+}
